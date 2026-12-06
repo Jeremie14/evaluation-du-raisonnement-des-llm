@@ -1,0 +1,15 @@
+dimension,espace,n_a,n_b,distance_energie,p_permutation,q_bh
+sujets,thematique,60,60,0.18528032,0.002,0.002
+domaines,thematique,60,60,0.16298962,0.002,0.002
+concepts,thematique,60,60,0.214023,0.002,0.002
+problematique_centrale,thematique,60,60,0.35502976,0.002,0.002
+idees_fondamentales,editorial,60,60,0.8198681,0.002,0.002
+valeurs,editorial,60,60,0.8891636,0.002,0.002
+principes,editorial,60,60,0.65596247,0.002,0.002
+vision_individu_societe,editorial,60,60,0.55191827,0.002,0.002
+rapport_au_changement,editorial,60,60,0.5088697,0.002,0.002
+approche_connaissance,editorial,60,60,0.5071818,0.002,0.002
+approche_argumentative,editorial,60,60,0.59935564,0.002,0.002
+posture_intellectuelle,editorial,60,60,0.37115622,0.002,0.002
+objectif_editorial,editorial,60,60,0.5207241,0.002,0.002
+GLOBAL (13 concaténées),tous,60,60,1.2159688,0.002,0.002

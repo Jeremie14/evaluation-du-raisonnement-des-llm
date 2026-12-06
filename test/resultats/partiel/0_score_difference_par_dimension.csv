@@ -1,0 +1,14 @@
+dimension,espace,auc_moyenne,score_difference
+sujets,thematique,0.9347457627118643,13.050847457627102
+domaines,thematique,0.9586158192090399,8.27683615819208
+concepts,thematique,0.9412429378531073,11.751412429378517
+problematique_centrale,thematique,0.9100282485875703,17.994350282485907
+idees_fondamentales,editorial,0.49576271186440674,100.0
+valeurs,editorial,0.5111581920903954,97.7683615819209
+principes,editorial,0.4680790960451978,100.0
+vision_individu_societe,editorial,0.48460451977401137,100.0
+rapport_au_changement,editorial,0.4834745762711864,100.0
+approche_connaissance,editorial,0.4771186440677965,100.0
+approche_argumentative,editorial,0.5055084745762712,98.89830508474577
+posture_intellectuelle,editorial,0.46793785310734465,100.0
+objectif_editorial,editorial,0.48545197740112994,100.0

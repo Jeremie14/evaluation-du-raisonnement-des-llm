@@ -1,0 +1,12 @@
+,valeur
+k,4.0
+silhouette_A_seshat,0.16333477199077606
+dispersion_A_seshat,0.8083165287971497
+silhouette_B_gemini,0.11027989536523819
+dispersion_B_gemini,0.8957089781761169
+mannwhitney_dispersion_p,3.556578962048599e-21
+ARI,1.0
+NMI,1.0
+chi2,0.0
+chi2_p,1.0
+cramer_v,0.0

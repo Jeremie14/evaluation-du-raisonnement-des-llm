@@ -1,0 +1,14 @@
+dimension,espace,jaccard_moyen,nb_moyen_A,nb_moyen_B,vide_A_%,vide_B_%,wilcoxon_p,q_bh
+sujets,thematique,0.0,2.0,2.0,0.0,0.0,1.0,1.0
+domaines,thematique,0.0,2.0,2.0,0.0,0.0,1.0,1.0
+concepts,thematique,0.0,2.0,2.0,0.0,0.0,1.0,1.0
+problematique_centrale,thematique,0.0,1.0,1.0,0.0,0.0,1.0,1.0
+idees_fondamentales,editorial,0.0,2.0,2.0,0.0,0.0,1.0,1.0
+valeurs,editorial,0.0,2.0,2.0,0.0,0.0,1.0,1.0
+principes,editorial,0.0,2.0,2.0,0.0,0.0,1.0,1.0
+vision_individu_societe,editorial,0.0,2.0,2.0,0.0,0.0,1.0,1.0
+rapport_au_changement,editorial,0.0,2.0,2.0,0.0,0.0,1.0,1.0
+approche_connaissance,editorial,0.0,2.0,2.0,0.0,0.0,1.0,1.0
+approche_argumentative,editorial,0.0,2.0,2.0,0.0,0.0,1.0,1.0
+posture_intellectuelle,editorial,0.0,2.0,2.0,0.0,0.0,1.0,1.0
+objectif_editorial,editorial,0.0,2.0,2.0,0.0,0.0,1.0,1.0
