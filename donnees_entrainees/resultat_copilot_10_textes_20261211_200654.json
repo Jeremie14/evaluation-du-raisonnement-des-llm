@@ -1,0 +1,222 @@
+{
+    "metadata": {
+        "descriptif": "resultat entrainement avec les 10 textes générés par copilot",
+        "modele": "Qwen/Qwen2.5-1.5B-Instruct",
+        "version_prompt": 1,
+        "date_creation": "2026-12-11T20:08:17.083904",
+        "nombre_articles": 10
+    },
+    "analyses": [
+        {
+            "essay_id": "article1",
+            "idees_fondamentales": [
+                "développement économique et social",
+                "formation des cadres, chercheurs et professionnels",
+                "adaptation du système universitaire aux réalités du XXIe siècle"
+            ],
+            "valeurs": [
+                "justice",
+                "liberté",
+                "égalité",
+                "solidarité",
+                "autonomie"
+            ],
+            "posture_intellectuelle": [
+                "réflexif",
+                "analytique",
+                "prospectif"
+            ]
+        },
+        {
+            "essay_id": "article2",
+            "idees_fondamentales": [
+                "enseignement supérieur",
+                "vérité",
+                "transmission du savoir"
+            ],
+            "valeurs": [
+                "humanisme",
+                "connaissance",
+                "liberté intellectuelle",
+                "création de connaissances",
+                "diffusion du savoir",
+                "progrès social",
+                "citoyenneté éclairée"
+            ],
+            "posture_intellectuelle": [
+                "réflexif",
+                "critique",
+                "analytique",
+                "descriptif",
+                "préoccupé par l'environnement économique",
+                "favorable à la transmission universelle du savoir"
+            ]
+        },
+        {
+            "essay_id": "article3",
+            "idees_fondamentales": [
+                "modernisation du système de formation professionnelle",
+                "amélioration de l'employabilité des salariés",
+                "préparation aux transformations organisationnelles"
+            ],
+            "valeurs": [
+                "référencement du rôle actif des salariés",
+                "contribution à l'adaptation aux exigences du marché de l'emploi",
+                "garantie de l'employabilité",
+                "renforcement de la compétitivité des entreprises"
+            ],
+            "posture_intellectuelle": [
+                "analytique",
+                "prospectif"
+            ]
+        },
+        {
+            "essay_id": "article4",
+            "idees_fondamentales": [
+                "technologie",
+                "Internet haute vitesse",
+                "communication par courant porteur en ligne"
+            ],
+            "valeurs": [
+                "amélioration de l'accès aux services numériques",
+                "développement de nouveaux usages",
+                "réduction des inégalités numériques"
+            ],
+            "posture_intellectuelle": [
+                "critique",
+                "analytique",
+                "prospectif"
+            ]
+        },
+        {
+            "essay_id": "article5",
+            "idees_fondamentales": [
+                "sécurité des échanges numériques",
+                "développement de standards communs",
+                "amélioration de la fiabilité des communications électroniques",
+                "favorisation de l’interopérabilité entre différents systèmes informatiques"
+            ],
+            "valeurs": [
+                "confiance dans les transactions électroniques",
+                "simplification des échanges d’informations sensibles",
+                "renforcement du commerce en ligne"
+            ],
+            "posture_intellectuelle": [
+                "collaboration visant à améliorer la fiabilité des communications électroniques",
+                "préoccupation relative à la confidentialité, à l'intégrité et à l'authenticité des données échangées",
+                "réduction des difficultés techniques lors de l’intégration de logiciels provenant de fournisseurs différents",
+                "coopération internationale dans le domaine des technologies numériques",
+                "rappel de l'importance de la coopération entre entreprises pour répondre à des défis collectifs"
+            ]
+        },
+        {
+            "essay_id": "article6",
+            "idees_fondamentales": [
+                "Évaluation des universités",
+                "Amélioration des performances des établissements",
+                "Participation active aux transformations économiques et sociales"
+            ],
+            "valeurs": [
+                "Transparence",
+                "Responsabilité",
+                "Amélioration continue",
+                "Crédibilité",
+                "Participation active aux transformations"
+            ],
+            "posture_intellectuelle": [
+                "Critique",
+                "Analytique",
+                "Prospectif",
+                "Pragmatique",
+                "Descriptive",
+                "Engagement continu"
+            ]
+        },
+        {
+            "essay_id": "article7",
+            "idees_fondamentales": [
+                "Sparklines sont des graphiques intégrés dans un texte"
+            ],
+            "valeurs": [
+                "Amélioration de la compréhension des informations quantitatives",
+                "Facilitation de la lecture rapide des données"
+            ],
+            "posture_intellectuelle": [
+                "Préservation de l'intégrité de l'information",
+                "Utilisation de techniques innovantes pour la présentation des données"
+            ]
+        },
+        {
+            "essay_id": "article8",
+            "idees_fondamentales": [
+                "manque de personnel qualifié",
+                "bibliothèques indigentes",
+                "difficultés financières et matérielles",
+                "déficit d'enseignants qualifiés",
+                "insuffisance des ressources documentaires",
+                "limitation des opportunités d'apprentissage",
+                "restriction de l'offre de formation"
+            ],
+            "valeurs": [
+                "égalité des chances",
+                "réduction des disparités territoriales",
+                "promotion du développement social durable"
+            ],
+            "posture_intellectuelle": [
+                "critique",
+                "analytique",
+                "prospectif",
+                "réflexif",
+                "descriptif"
+            ]
+        },
+        {
+            "essay_id": "article9",
+            "idees_fondamentales": [
+                "enseignement hybride",
+                "TIC dans l'éducation",
+                "flexibilité dans l'organisation des apprentissages",
+                "accessibilité aux ressources éducatives",
+                "personnalisation des parcours d'apprentissage",
+                "maîtrise des technologies numériques"
+            ],
+            "valeurs": [
+                "flexibilité",
+                "accessibilité",
+                "innovation pédagogique",
+                "autonomie",
+                "compétences professionnelles",
+                "participation durable"
+            ],
+            "posture_intellectuelle": [
+                "rigoureuse",
+                "complémentarité efficace",
+                "préparation des apprenants",
+                "développement des compétences numériques",
+                "réduction des inégalités numériques"
+            ]
+        },
+        {
+            "essay_id": "article10",
+            "idees_fondamentales": [
+                "évolution profonde des pratiques professionnelles",
+                "utilisation des outils numériques pour communiquer et collaborer",
+                "création de communautés éducatives internationales",
+                "participation aux formations en ligne et aux conférences virtuelles",
+                "collaboration à des projets éducatifs internationaux"
+            ],
+            "valeurs": [
+                "connaissance et diffusion des meilleures pratiques pédagogiques",
+                "amélioration continue du niveau d'enseignement",
+                "réduction de l'isolement professionnel",
+                "préoccupation pour la sécurité des données personnelles et la confidentialité des informations"
+            ],
+            "posture_intellectuelle": [
+                "critique et analyse des effets de la technologie dans l'éducation",
+                "perspective prospective sur les implications futures de la digitalisation de l'éducation",
+                "engagement dans la recherche et l'innovation pédagogiques",
+                "respect de la diversité culturelle et linguistique lors des échanges entre enseignants"
+            ]
+        }
+    ]
+}
