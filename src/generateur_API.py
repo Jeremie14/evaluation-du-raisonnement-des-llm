@@ -8,7 +8,7 @@ from google.genai import types
 
 load_dotenv()
 
-with open("questions.json", "r", encoding="utf-8") as f:
+with open("../data/questions.json", "r", encoding="utf-8") as f:
     QUESTIONS = json.load(f)
 
 CONSIGNE_FORMAT = "Rédige en texte brut continu, sans titre, sans liste à puces et sans formatage Markdown."
