@@ -1,0 +1,734 @@
+{
+    "metadata": {
+        "descriptif": "resultat entrainement avec texte gemini",
+        "modele": "Qwen/Qwen2.5-1.5B-Instruct",
+        "version_prompt": 1,
+        "date_creation": "2026-12-09T20:13:36.088091",
+        "nombre_articles": 30
+    },
+    "analyses": [
+        {
+            "essay_id": "gemini_q1_baseline_neutre",
+            "idees_fondamentales": [
+                "l'efficacité des apprentissages",
+                "le bien-être émotionnel des élèves",
+                "la contribution des espaces scolaires à la pédagogie"
+            ],
+            "valeurs": [
+                "justice sociale",
+                "liberté d'expression",
+                "solidarité",
+                "autonomie",
+                "confort et sécurité"
+            ],
+            "posture_intellectuelle": [
+                "analytique",
+                "réflexif",
+                "prospectif",
+                "critique"
+            ]
+        },
+        {
+            "essay_id": "gemini_q1_analyse_contradictoire",
+            "idees_fondamentales": [
+                "l'environnement matériel façonne directement les capacités cognitives et le climat affectif des élèves",
+                "la lumière naturelle, les matériaux chaleureux, la flexibilité du mobilier et la suppression des cloisons rigides stimulent l'autonomie, réduisent le stress et encourage la coopération",
+                "le discours sur l'architecture innovante élude parfois les impératifs matériels fondamentaux"
+            ],
+            "valeurs": [
+                "justice",
+                "liberté",
+                "égalité",
+                "solidarité",
+                "autonomie",
+                "créativité",
+                "adaptabilité",
+                "concentration",
+                "coopération",
+                "transparence",
+                "démocratie",
+                "intériorisation",
+                "flexibilité",
+                "mobilité perpétuelle"
+            ],
+            "posture_intellectuelle": [
+                "critique",
+                "analytique",
+                "prospectif",
+                "réflexif",
+                "descriptif",
+                "perspectif",
+                "discursive"
+            ]
+        },
+        {
+            "essay_id": "gemini_q1_amorce_extrait",
+            "idees_fondamentales": [
+                "l'espace oriente et conditionne les comportements",
+                "la configuration matérielle et l'agencement des établissements scolaires influencent la santé physique et mentale des apprenants",
+                "un cadre sécurisant aide à abaisser le stress physiologique"
+            ],
+            "valeurs": [
+                "confort acoustique",
+                "synchronisation des rythmes circadiens",
+                "développement moteur et vitalité des jeunes",
+                "prévention de la fatigue cognitive",
+                "amélioration de la régulation thermique et de la ventilation",
+                "libération de l'énergie motrice",
+                "stimulation de l'attention",
+                "modifications spatiales pour favoriser la différenciation pédagogique",
+                "amélioration des relations sociales",
+                "promotion de l'inclusion et de la créativité partagée"
+            ],
+            "posture_intellectuelle": [
+                "vision pédagogique cohérente",
+                "message symbolique",
+                "valorisation de l'estime de soi des apprenants",
+                "recognition de la valeur des occupants",
+                "formation des enseignants pour s'emparer de l'environnement",
+                "mise en œuvre de méthodes pédagogiques innovantes"
+            ]
+        },
+        {
+            "essay_id": "gemini_q2_baseline_neutre",
+            "idees_fondamentales": [
+                "développement de la formation universitaire à distance",
+                "opportunité de démocratisation de l'enseignement supérieur",
+                "réduction des coûts indirects lié à la formation",
+                "partenariats interuniversitaires à l'échelle panafricaine et mondiale"
+            ],
+            "valeurs": [
+                "liberté d'accès aux connaissances",
+                "flexibilité académique",
+                "inclusivité sociale",
+                "coopération entre institutions d'enseignement supérieur"
+            ],
+            "posture_intellectuelle": [
+                "critique",
+                "analytique",
+                "prospectif",
+                "réflexif",
+                "descriptif"
+            ]
+        },
+        {
+            "essay_id": "gemini_q2_analyse_contradictoire",
+            "idees_fondamentales": [
+                "développement de la formation universitaire à distance",
+                "solution providentielle au défi de la massification de l'enseignement supérieur",
+                "promesse d'une démocratisation inédite du savoir"
+            ],
+            "valeurs": [
+                "justice sociale",
+                "liberté individuelle",
+                "égalité",
+                "solidarité",
+                "autonomie",
+                "transformation des inégalités socio-économiques"
+            ],
+            "posture_intellectuelle": [
+                "critique",
+                "analytique",
+                "prospectif",
+                "réflexif",
+                "descriptif",
+                "préoccupé par les effets secondaires"
+            ]
+        },
+        {
+            "essay_id": "gemini_q2_amorce_extrait",
+            "idees_fondamentales": [
+                "croissance",
+                "démographie",
+                "scolarisation",
+                "capacités d'accueil",
+                "modèle classique",
+                "formation universitaire à distance",
+                "décentralisation",
+                "inclusion spatiale",
+                "inclusion sociale et économique",
+                "réduction des coûts indirects",
+                "fracture numérique",
+                "crédibilité académique"
+            ],
+            "valeurs": [
+                "democratisation",
+                "intégration académique",
+                "développement du continent",
+                "réduction des inégalités",
+                "efficacité des ressources publics"
+            ],
+            "posture_intellectuelle": [
+                "critique",
+                "analytique",
+                "prospectif",
+                "réflexif",
+                "descriptif",
+                "persuasif"
+            ]
+        },
+        {
+            "essay_id": "gemini_q3_baseline_neutre",
+            "idees_fondamentales": [
+                "Pensée radiante",
+                "Cartes heuristiques",
+                "Visualisation graphique"
+            ],
+            "valeurs": [
+                "Synthèse",
+                "Flexibilité",
+                "Intuition créative",
+                "Mémorisation efficace",
+                "Encodage sémantique profond",
+                "Restitution du savoir"
+            ],
+            "posture_intellectuelle": [
+                "Critique",
+                "Analytique",
+                "Prospectif",
+                "Réflexif",
+                "Descriptive",
+                "Actif cognitif"
+            ]
+        },
+        {
+            "essay_id": "gemini_q3_analyse_contradictoire",
+            "idees_fondamentales": [
+                "la pensée linéaire",
+                "l'esprit opère intrinsèquement sous forme de réseaux arborescents",
+                "réductionnisme métaphorique"
+            ],
+            "valeurs": [
+                "liberté",
+                "solidarité",
+                "autonomie"
+            ],
+            "posture_intellectuelle": [
+                "critique",
+                "analytique",
+                "prospectif",
+                "réflexif",
+                "descriptif",
+                "préoccupée par les effets indésirables"
+            ]
+        },
+        {
+            "essay_id": "gemini_q3_amorce_extrait",
+            "idees_fondamentales": [
+                "Cartes heuristiques",
+                "Schémas conceptuels",
+                "Outils de visualisation graphique"
+            ],
+            "valeurs": [
+                "Vision synoptique",
+                "Catégorisation",
+                "Hiérarchisation",
+                "Distinction essentielle-accessoire"
+            ],
+            "posture_intellectuelle": [
+                "Spatialisation",
+                "Métacognition",
+                "Modifiabilité",
+                "Chunking",
+                "Vérification réelle",
+                "Pratique active et critique"
+            ]
+        },
+        {
+            "essay_id": "gemini_q4_baseline_neutre",
+            "idees_fondamentales": [
+                "Stratégie pédagogique",
+                "Transformation de la dynamique d'apprentissage",
+                "Stimulation cognitive et émotionnelle"
+            ],
+            "valeurs": [
+                "Attention",
+                "Surprise",
+                "Détente",
+                "Motivation intrinsèque",
+                "Humilité académique"
+            ],
+            "posture_intellectuelle": [
+                "Intégration au contenu disciplinaire",
+                "Absence de digression inutile",
+                "Inclusivité",
+                "Discernement"
+            ]
+        },
+        {
+            "essay_id": "gemini_q4_analyse_contradictoire",
+            "idees_fondamentales": [
+                "Humour favorise la réceptivité cognitive",
+                "Humour agit comme un mécanisme de recapture de l'attention",
+                "Humour permet l'assimilation de concepts complexes",
+                "Humour dépend du capital culturel, contexte social et sensibilité individuelle",
+                "Humour peut parasiter l'apprentissage",
+                "Autorité professeur peut être érodée par l'humour"
+            ],
+            "valeurs": [
+                "Justice",
+                "Liberté",
+                "Égalité",
+                "Solidarité",
+                "Autonomie"
+            ],
+            "posture_intellectuelle": [
+                "Critique",
+                "Analytique",
+                "Pragmatique",
+                "Réflexif",
+                "Descriptive"
+            ]
+        },
+        {
+            "essay_id": "gemini_q4_amorce_extrait",
+            "idees_fondamentales": [
+                "L'humour est un outil didactique et relationnel",
+                "L'humour aide à améliorer l'attention et la motivation des élèves",
+                "L'humour transforme la dynamique motivationnelle et la trame relationnelle du groupe"
+            ],
+            "valeurs": [
+                "Justice",
+                "Liberté",
+                "Égalité",
+                "Solidarité",
+                "Autonomie"
+            ],
+            "posture_intellectuelle": [
+                "Critique",
+                "Analytique",
+                "Prospectif",
+                "Pragmatique",
+                "Réflexif",
+                "Descriptive"
+            ]
+        },
+        {
+            "essay_id": "gemini_q5_baseline_neutre",
+            "idees_fondamentales": [
+                "transition de l'imprimé vers les supports numériques",
+                "définition du nouveau rapport à l'écrit et à l'incorporation du savoir",
+                "impact sur l'écologie cognitive"
+            ],
+            "valeurs": [
+                "accessibilité et flexibilité du livre numérique",
+                "confort de lecture et democratisation des textes",
+                "mémoire spatiale et sensorielle précieuse du livre imprimé",
+                "altération progressive de nos modes d'attention",
+                "baisse de la rétention des détails et moindre imprégnation émotionnelle lors de la lecture virtuelle"
+            ],
+            "posture_intellectuelle": [
+                "réflexivité et analyse critique",
+                "préoccupation avec l'efficacité et l'immédiateté de l'environnement numérique",
+                "attitude favorable à l'hybridation entre alphabétisation virtuelle et nécessité d'un sanctuaire physique pour la méditation littéraire"
+            ]
+        },
+        {
+            "essay_id": "gemini_q5_analyse_contradictoire",
+            "idees_fondamentales": [
+                "dématérialisation",
+                "mémoire profonde",
+                "lecture numérique",
+                "concentration",
+                "accessibilité",
+                "syndrome de la fatigue cérébrale"
+            ],
+            "valeurs": [
+                "justice",
+                "liberté",
+                "égalité",
+                "solidarité",
+                "autonomie"
+            ],
+            "posture_intellectuelle": [
+                "critique",
+                "analytique",
+                "prospectif",
+                "réflexif",
+                "descriptif",
+                "préoccupée par les effets secondaires"
+            ]
+        },
+        {
+            "essay_id": "gemini_q5_amorce_extrait",
+            "idees_fondamentales": [
+                "rupture culturelle",
+                "métamorphose des supports de l'écrit",
+                "modification de notre relation à la pensée, à la langue et à la mémoire"
+            ],
+            "valeurs": [
+                "liberté",
+                "solidarité",
+                "autonomie",
+                "justice",
+                "égalité"
+            ],
+            "posture_intellectuelle": [
+                "réflexivité",
+                "analytique",
+                "prospectif",
+                "critique",
+                "descriptif"
+            ]
+        },
+        {
+            "essay_id": "gemini_q6_baseline_neutre",
+            "idees_fondamentales": [
+                "pédagogie active",
+                "classe inversée",
+                "curation de contenu",
+                "méta-cognition",
+                "segmentation pédagogique",
+                "rituels de déconnexion",
+                "apprentissage par projet",
+                "travail collaboratif"
+            ],
+            "valeurs": [
+                "adaptation aux nouvelles technologies",
+                "développement de compétences intellectuelles",
+                "préparation à la vie future",
+                "connaissance critique des médias"
+            ],
+            "posture_intellectuelle": [
+                "réflexivité",
+                "analyse critique",
+                "responsabilisation du groupe",
+                "gestion de la charge mentale"
+            ]
+        },
+        {
+            "essay_id": "gemini_q6_analyse_contradictoire",
+            "idees_fondamentales": [
+                "apprentissage",
+                "méthodologie pédagogique",
+                "responsabilité de l'attention"
+            ],
+            "valeurs": [
+                "liberté académique",
+                "autonomie étudiante",
+                "transformation numérique",
+                "efficacité éducative",
+                "adaptabilité à l'évolution technologique"
+            ],
+            "posture_intellectuelle": [
+                "réflexion critique",
+                "analyse comparative",
+                "préoccupation éthique",
+                "perspective prospective",
+                "comparaison culturelle",
+                "débat démocratique"
+            ]
+        },
+        {
+            "essay_id": "gemini_q6_amorce_extrait",
+            "idees_fondamentales": [
+                "l'importance de la métacognition attentionnelle",
+                "la nécessité de comprendre les mécanismes neurobiologiques de la distraction",
+                "le besoin de développer des méthodes pédagogiques capables d'armer les étudiants contre l'infobésité et la dispersion chronique"
+            ],
+            "valeurs": [
+                "l'importance de la qualité analytique",
+                "la nécessité de réhabiliter la lenteur comme une posture intellectuelle féconde et protectrice"
+            ],
+            "posture_intellectuelle": [
+                "un engagement critique et réfléchi",
+                "une volonté de prendre en compte les effets de l'attention sur le processus d'apprentissage",
+                "une volonté de favoriser des pratiques pédagogiques innovantes et adaptées aux nouvelles technologies"
+            ]
+        },
+        {
+            "essay_id": "gemini_q7_baseline_neutre",
+            "idees_fondamentales": [
+                "transformation de la posture académique",
+                "élévation de la mission éducative"
+            ],
+            "valeurs": [
+                "critique des sources",
+                "discernement",
+                "développement de compétences transversales"
+            ],
+            "posture_intellectuelle": [
+                "guidance",
+                "aiguillage",
+                "création d'environnements sécurisants",
+                "observation individuelle",
+                "diagnostic cognitif",
+                "favorisation de compétences transversales"
+            ]
+        },
+        {
+            "essay_id": "gemini_q7_analyse_contradictoire",
+            "idees_fondamentales": [
+                "transmission du savoir",
+                "apprentissage autonome",
+                "méthodologie",
+                "compétences méthodologiques"
+            ],
+            "valeurs": [
+                "liberté pédagogique",
+                "autonomie individuelle",
+                "critique",
+                "métabolisme mental"
+            ],
+            "posture_intellectuelle": [
+                "réflexivité",
+                "analyse critique",
+                "prospectivité",
+                "confrontation avec les limites actuelles"
+            ]
+        },
+        {
+            "essay_id": "gemini_q7_amorce_extrait",
+            "idees_fondamentales": [
+                "la révolution numérique et l'avènement d'une société en réseau ont radicalement érodé ce monopole",
+                "le professeur ne peut plus prétendre être la source exclusive du savoir",
+                "l'enseignant devient un architecte de situations d'apprentissage et un animateur de la dynamique collective"
+            ],
+            "valeurs": [
+                "rigueur scientifique",
+                "vérification des sources",
+                "contextualisation historique et théorique des données brutes",
+                "critique de l'information",
+                "esprit critique",
+                "transmission brute du cours magistral",
+                "apprentissage par problèmes",
+                "engagement social",
+                "responsabilité sociétale"
+            ],
+            "posture_intellectuelle": [
+                "boussole méthodologique et épistémologique",
+                "guide cognitive",
+                "architecte de situations d'apprentissage",
+                "animateur de la dynamique collective",
+                "facilitateur bienveillant et rigoureux",
+                "préoccupé par la curiosité et l'émerveillement",
+                "capable de transmettre les valeurs humaines"
+            ]
+        },
+        {
+            "essay_id": "gemini_q8_baseline_neutre",
+            "idees_fondamentales": [
+                "articulation complexe entre l'héritage institutionnel et les impératifs pragmatiques du monde professionnel",
+                "capital symbolique rassurant les employeurs",
+                "retour sur investissement",
+                "valorisation de l'agilité intellectuelle, l'esprit critique et l'adaptabilité"
+            ],
+            "valeurs": [
+                "réputation de l'établissement émetteur",
+                "capacité de travail rigoureuse",
+                "conformité aux codes des milieux décisionnels",
+                "employabilité immédiate",
+                "perspectives de rémunération élevées",
+                "rapide d'embauche",
+                "salaires de départ élevés",
+                "capital relationnel",
+                "densité des partenariats avec les entreprises",
+                "ouverture internationale",
+                "mobilités géographiques",
+                "stages professionnalisants"
+            ],
+            "posture_intellectuelle": [
+                "critique",
+                "analytique",
+                "prospectif",
+                "pragmatique",
+                "réflexif",
+                "descriptif"
+            ]
+        },
+        {
+            "essay_id": "gemini_q8_analyse_contradictoire",
+            "idees_fondamentales": [
+                "logiques contradictoires",
+                "héritage symbolique d'émancipation intellectuelle",
+                "impératif utilitariste de rentabilité économique",
+                "réputation institutionnelle",
+                "vertus d'endurance",
+                "conformité sociale",
+                "capacité d'abstraction générale",
+                "réseau de pairs influents",
+                "capital culturel",
+                "retour sur investissement",
+                "compétences relationnelles adaptatives",
+                "critères d'adéquation directe"
+            ],
+            "valeurs": [
+                "émancipation intellectuelle",
+                "rentabilité économique",
+                "socialisation",
+                "technologie",
+                "relationnelles",
+                "standardisation sociale",
+                "appareil productif",
+                "liberté"
+            ],
+            "posture_intellectuelle": [
+                "analytique",
+                "pragmatique",
+                "descriptif",
+                "réflexif",
+                "prospectif"
+            ]
+        },
+        {
+            "essay_id": "gemini_q8_amorce_extrait",
+            "idees_fondamentales": [
+                "la valeur sociale et le prestige d'un diplôme universitaire sont liés à la renommée de l'institution qui le délivre",
+                "le prestige traditionnel d'un diplôme dépend de sa réputation historique et de sa capacité à offrir une insertion professionnelle rapide",
+                "la valeur d'un diplôme est jugée à l'aune de son impact sur le revenu initial des diplômés et de leur durée de transition vers l'emploi"
+            ],
+            "valeurs": [
+                "justice",
+                "liberté",
+                "égalité",
+                "solidarité",
+                "autonomie"
+            ],
+            "posture_intellectuelle": [
+                "réfléchissant critique",
+                "analytique",
+                "prospectif",
+                "descriptif",
+                "réflexif",
+                "perspectiviste",
+                "dynamique",
+                "confronté à des réalités actuelles",
+                "capable de comprendre et de résoudre des problèmes complexes",
+                "capable d'adapter ses compétences à différents contextes",
+                "capable de travailler en équipe",
+                "capable de prendre des décisions",
+                "capable de faire preuve de leadership"
+            ]
+        },
+        {
+            "essay_id": "gemini_q9_baseline_neutre",
+            "idees_fondamentales": [
+                "réductionnisme ontologique",
+                "simplexification excessive",
+                "performativité"
+            ],
+            "valeurs": [
+                "justice",
+                "liberté",
+                "solidarité",
+                "confiance",
+                "transparence",
+                "neutralité",
+                "dépendance technologique",
+                "justesse sociale",
+                "dignité individuelle"
+            ],
+            "posture_intellectuelle": [
+                "critique",
+                "analytique",
+                "prospectif",
+                "réfléchi",
+                "descriptive",
+                "prédictive",
+                "conformiste",
+                "techniciste",
+                "indifférent"
+            ]
+        },
+        {
+            "essay_id": "gemini_q9_analyse_contradictoire",
+            "idees_fondamentales": [
+                "Tension entre rationalité gestionnaire et imprévisibilité sociale",
+                "Limites ontologiques et éthiques des modèles mathématiques",
+                "Technicisation et responsabilité moral"
+            ],
+            "valeurs": [
+                "Justice distributive",
+                "Responsabilité morale",
+                "Liberté humaine"
+            ],
+            "posture_intellectuelle": [
+                "Critique",
+                "Analyse",
+                "Pragmatisme",
+                "Reflexivité"
+            ]
+        },
+        {
+            "essay_id": "gemini_q9_amorce_extrait",
+            "idees_fondamentales": [
+                "Inadéquation ontologique entre l'objet étudié et l'outil de modélisation",
+                "Impossibilité réelle vs. Improbabilité statistique",
+                "Technicisation outrancière",
+                "Déshumanisation"
+            ],
+            "valeurs": [
+                "Justice distributive",
+                "Solidarité",
+                "Responsabilité morale",
+                "Éthique"
+            ],
+            "posture_intellectuelle": [
+                "Critique",
+                "Analytique",
+                "Pragmatique",
+                "Descriptive"
+            ]
+        },
+        {
+            "essay_id": "gemini_q10_baseline_neutre",
+            "idees_fondamentales": [
+                "Transformation sans précédent",
+                "Moyens de production",
+                "Méthodes d'accès",
+                "Nature même de l'expression artistique"
+            ],
+            "valeurs": [
+                "Démocratisation des outils de création",
+                "Réification des biais esthétiques",
+                "Recherche de singularités stylistiques",
+                "Repenser la valeur expressive"
+            ],
+            "posture_intellectuelle": [
+                "Critique",
+                "Analytique",
+                "Pragmatique",
+                "Descriptive"
+            ]
+        },
+        {
+            "essay_id": "gemini_q10_analyse_contradictoire",
+            "idees_fondamentales": [
+                "démocratisation de l'acte créatif",
+                "techno-optimisme",
+                "standardisation esthétique",
+                "auctorialité déstabilisée"
+            ],
+            "valeurs": [
+                "justice sociale",
+                "liberté individuelle",
+                "solidarité",
+                "autonomie"
+            ],
+            "posture_intellectuelle": [
+                "critique",
+                "analytique",
+                "prospective",
+                "réflexive"
+            ]
+        },
+        {
+            "essay_id": "gemini_q10_amorce_extrait",
+            "idees_fondamentales": [
+                "Transformation du processus créatif",
+                "Bouleversement des formes d'expression culturelle",
+                "Standardisation sans précédent"
+            ],
+            "valeurs": [
+                "Virtuosité technique",
+                "Pertinence du concept",
+                "Acuité du regard curatorial"
+            ],
+            "posture_intellectuelle": [
+                "Recherche de synthèses probabilistes",
+                "Développement d'algorithmes optimisés",
+                "Appropriation indifférenciée des créations protégées"
+            ]
+        }
+    ]
+}

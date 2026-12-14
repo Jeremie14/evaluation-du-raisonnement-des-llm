@@ -1,0 +1,1079 @@
+{
+    "metadata": {
+        "descriptif": "validation croisée pli 6",
+        "modele": "Qwen/Qwen2.5-1.5B-Instruct",
+        "version_prompt": 1,
+        "date_creation": "2026-12-07T18:11:01.310139",
+        "nombre_articles": 57
+    },
+    "analyses": [
+        {
+            "essay_id": "mysql_article_10097",
+            "idees_fondamentales": [
+                "Université virtuelle des affaires enseigne la technique pour réussir dans le e-commerce ou le e-business"
+            ],
+            "valeurs": [
+                "Partage gratuit des connaissances",
+                "Sécurité et confidentialité des données"
+            ],
+            "posture_intellectuelle": [
+                "Critique",
+                "Pragmatisme"
+            ]
+        },
+        {
+            "essay_id": "mysql_article_24587",
+            "idees_fondamentales": [
+                "Humour dans la pédagogie",
+                "Amélioration de l'engagement des apprenants"
+            ],
+            "valeurs": [
+                "Motivation des apprenants",
+                "Facilitation de l'apprentissage"
+            ],
+            "posture_intellectuelle": [
+                "Analyse critique",
+                "Pratique pédagogique",
+                "Innovation pédagogique"
+            ]
+        },
+        {
+            "essay_id": "mysql_article_42583",
+            "idees_fondamentales": [
+                "Éducation et autonomie",
+                "Société démocratique",
+                "Communauté et collaboration"
+            ],
+            "valeurs": [
+                "Motivation",
+                "Plaisir",
+                "Identité",
+                "Liens sociaux",
+                "Futur possible",
+                "Autonomie"
+            ],
+            "posture_intellectuelle": [
+                "Critique",
+                "Analyse",
+                "Pragmatisme",
+                "Réflexion",
+                "Descriptif",
+                "Questionnement",
+                "Interaction sociale"
+            ]
+        },
+        {
+            "essay_id": "mysql_article_27731",
+            "idees_fondamentales": [
+                "symbolique",
+                "modernité",
+                "ancrage dans la tradition",
+                "aménagement des espaces d'apprentissage"
+            ],
+            "valeurs": [
+                "conception plus ouverte et moins hiérarchique de l'éducation",
+                "valorisation des communautés",
+                "intégration de l'espace d'apprentissage à la communauté",
+                "développement durable des bâtiments"
+            ],
+            "posture_intellectuelle": [
+                "critique",
+                "analytique",
+                "préoccupé par la qualité environnementale des bâtiments",
+                "favorable à l'intégration des communautés dans les écoles"
+            ]
+        },
+        {
+            "essay_id": "mysql_article_44022",
+            "idees_fondamentales": [
+                "La Terre est un système vivant",
+                "L'environnement est produit par les êtres vivants",
+                "Il existe une relation d'interdépendance entre les êtres vivants et leur environnement"
+            ],
+            "valeurs": [
+                "Responsabilité écologique",
+                "Solidarité",
+                "Autonomie et autonomisation"
+            ],
+            "posture_intellectuelle": [
+                "Critique de l'idéologie économique",
+                "Appréciation de l'interaction entre les êtres vivants et leur environnement",
+                "Prise de conscience de l'importance de l'interdépendance",
+                "Innovation artistique et pédagogique",
+                "Promotion de l'engagement citoyen"
+            ]
+        },
+        {
+            "essay_id": "mysql_article_9465",
+            "idees_fondamentales": [
+                "Élaboration d'un rapport sur l'état et les besoins de l'éducation",
+                "Mise en place d'une démarche de recherche et d'innovation en éducation",
+                "Dialogue entre les chercheurs et les praticiens pour améliorer les pratiques éducatives"
+            ],
+            "valeurs": [
+                "Accroissement des échanges entre les savoirs d'expériences et les savoirs savants",
+                "Intensification du dialogue et de la collaboration entre les chercheurs et les praticiens",
+                "Amélioration des pratiques éducatives grâce à la recherche et à l'innovation"
+            ],
+            "posture_intellectuelle": [
+                "Critique",
+                "Analytique",
+                "Prospectif"
+            ]
+        },
+        {
+            "essay_id": "mysql_article_37792",
+            "idees_fondamentales": [
+                "Synergie",
+                "Intégration multiculturelle",
+                "Compétence interculturelle"
+            ],
+            "valeurs": [
+                "Justice",
+                "Solidarité",
+                "Autonomie",
+                "Egalité",
+                "Flexibilité",
+                "Créativité"
+            ],
+            "posture_intellectuelle": [
+                "Critique",
+                "Analytique",
+                "Pragmatique"
+            ]
+        },
+        {
+            "essay_id": "mysql_article_43510",
+            "idees_fondamentales": [
+                "question de la philosophie des lieux d'apprentissage",
+                "l’émergence de la question dans le contexte actuel",
+                "la nécessité de comprendre l’objet, sa raison d'être et la pertinence de son fonctionnement"
+            ],
+            "valeurs": [
+                "solidarité",
+                "intégration de l'altérité",
+                "créativité",
+                "empathie",
+                "respect de l'autre",
+                "démocratie",
+                "apprentissage",
+                "progression des apprentissages",
+                "valorisation des compétences",
+                "pédagogie"
+            ],
+            "posture_intellectuelle": [
+                "critique",
+                "analytique",
+                "prospectif",
+                "réflexif",
+                "descriptif",
+                "préoccupé par la question culturelle",
+                "intéressé par la transformation et le changement",
+                "favorisé par l’acceptabilité du lieu",
+                "concerné par la participation des usagers"
+            ]
+        },
+        {
+            "essay_id": "mysql_article_49303",
+            "idees_fondamentales": [
+                "Langage animal",
+                "Intelligence artificielle",
+                "Communication animale"
+            ],
+            "valeurs": [
+                "Compatibilité humaines-animaux",
+                "Développement de nouvelles technologies",
+                "Amélioration de la compréhension naturelle"
+            ],
+            "posture_intellectuelle": [
+                "Critique",
+                "Analyse",
+                "Pragmatisme"
+            ]
+        },
+        {
+            "essay_id": "mysql_article_27526",
+            "idees_fondamentales": [
+                "Évaluation des élèves",
+                "Inégalités éducatives",
+                "Impact de l'évaluation sur les élèves"
+            ],
+            "valeurs": [
+                "Justice sociale",
+                "Éducation équitable",
+                "Confiance en soi des élèves"
+            ],
+            "posture_intellectuelle": [
+                "Critique",
+                "Analyse",
+                "Discussion",
+                "Recherche",
+                "Intervention publique"
+            ]
+        },
+        {
+            "essay_id": "mysql_article_51636",
+            "idees_fondamentales": [
+                "tyrannie de la similarité",
+                "syndrome de la dinde",
+                "optimisation aveugle"
+            ],
+            "valeurs": [
+                "sécurité",
+                "efficacité",
+                "résilience"
+            ],
+            "posture_intellectuelle": [
+                "questionnement",
+                "humilité cognitive",
+                "adaptabilité"
+            ]
+        },
+        {
+            "essay_id": "mysql_article_11092",
+            "idees_fondamentales": [
+                "guide pratique",
+                "enseignement visuel",
+                "connaissance approfondie"
+            ],
+            "valeurs": [
+                "joie de jardinage",
+                "amélioration du jardin",
+                "préparation du jardin"
+            ],
+            "posture_intellectuelle": [
+                "explication claire",
+                "utilisation de graphismes",
+                "développement des compétences"
+            ]
+        },
+        {
+            "essay_id": "mysql_article_48505",
+            "idees_fondamentales": [
+                "Dépendance réciproque",
+                "Interdépendance économique",
+                "Interdépendance entre les peuples",
+                "Interdépendance des phénomènes"
+            ],
+            "valeurs": [
+                "Solidarité",
+                "Autonomie",
+                "Souveraineté"
+            ],
+            "posture_intellectuelle": [
+                "Analytique",
+                "Critique",
+                "Prospective",
+                "Pragmatique",
+                "Descriptive"
+            ]
+        },
+        {
+            "essay_id": "mysql_article_37062",
+            "idees_fondamentales": [
+                "Élaboration des tendances des médias sociaux",
+                "Utilisation de l'empathie pour capturer l'attention"
+            ],
+            "valeurs": [
+                "Amélioration de la communication",
+                "Appréciation de l'émotion",
+                "Intelligence collective"
+            ],
+            "posture_intellectuelle": [
+                "Critique approfondie des pratiques actuelles",
+                "Promotion de la concision",
+                "Adoption de méthodes scientifiques"
+            ]
+        },
+        {
+            "essay_id": "mysql_article_25669",
+            "idees_fondamentales": [
+                "utilisation des téléphones portables",
+                "capital social et culturel"
+            ],
+            "valeurs": [
+                "accessibilité des TIC",
+                "solidarité et coopération"
+            ],
+            "posture_intellectuelle": [
+                "analytique",
+                "réflexive"
+            ]
+        },
+        {
+            "essay_id": "mysql_article_35449",
+            "idees_fondamentales": [
+                "Éducation démocratique",
+                "Participation active des élèves",
+                "Communication et collaboration entre élèves"
+            ],
+            "valeurs": [
+                "Démocratie",
+                "Participation sociale",
+                "Intelligence collective"
+            ],
+            "posture_intellectuelle": [
+                "Analytique",
+                "Pragmatique",
+                "Prospectif"
+            ]
+        },
+        {
+            "essay_id": "mysql_article_24589",
+            "idees_fondamentales": [
+                "utilisation de l'humour",
+                "l'humour est utilisé pour réduire l'anxiété et créer une atmosphère positive",
+                "la métaphore et l'analogie facilitent la mémorisation"
+            ],
+            "valeurs": [
+                "amélioration de l'apprentissage",
+                "réduction de l'anxiété",
+                "augmentation du niveau de compréhension et de rétention cognitive"
+            ],
+            "posture_intellectuelle": [
+                "adaptation des techniques d'enseignement aux différents niveaux d'apprentissage",
+                "utilisation appropriée des stratégies d'enseignement",
+                "préoccupation avec l'efficacité de l'humour dans l'enseignement"
+            ]
+        },
+        {
+            "essay_id": "mysql_article_11465",
+            "idees_fondamentales": [
+                "la lecture papier est un outil précieux pour l'apprentissage tout au long de la vie"
+            ],
+            "valeurs": [
+                "l'amour du papier est lié à la reconnaissance de la valeur ajoutée des bibliothèques et des bibliothécaires"
+            ],
+            "posture_intellectuelle": [
+                "MacArthur critique l'utilisation de la recommandation automatique sur Internet pour remplacer la recommandation personnelle basée sur les relations interpersonnelles"
+            ]
+        },
+        {
+            "essay_id": "mysql_article_44905",
+            "idees_fondamentales": [
+                "Ambassadeurs du rayonnement de la France",
+                "Chances et perspectives d'avenir",
+                "Bilinguisme et globalisation"
+            ],
+            "valeurs": [
+                "Intelligence et culture",
+                "Flexibilité et polyvalence",
+                "Maîtrise de langues et éducation soignée"
+            ],
+            "posture_intellectuelle": [
+                "Analytique",
+                "Prospective",
+                "Critique"
+            ]
+        },
+        {
+            "essay_id": "mysql_article_35654",
+            "idees_fondamentales": [
+                "L'éducation n'est pas un luxe mais une nécessité",
+                "L'apprentissage devient une activité intéressante et productive",
+                "L'école doit devenir attirante et invitante"
+            ],
+            "valeurs": [
+                "Justice sociale",
+                "Égalité",
+                "Solidarité",
+                "Autonomie"
+            ],
+            "posture_intellectuelle": [
+                "Critique",
+                "Analytique",
+                "Prospectif",
+                "Réflexif"
+            ]
+        },
+        {
+            "essay_id": "mysql_article_44099",
+            "idees_fondamentales": [
+                "Économie doit prendre en compte non seulement le niveau de vie, mais aussi la qualité de vie.",
+                "Les ressources naturelles et humaines devraient être considérées comme des formes de capital.",
+                "L'économie doit être adaptée à la croissance démographique future.",
+                "Une vision plus critique de l'économie est nécessaire pour comprendre les effets des théories dominantes."
+            ],
+            "valeurs": [
+                "Qualité de vie",
+                "Consommation durable",
+                "Société coopérative"
+            ],
+            "posture_intellectuelle": [
+                "Critique des théories dominantes",
+                "Apprentissage de nouvelles perspectives économiques",
+                "Promotion de l'éducation et de l'innovation"
+            ]
+        },
+        {
+            "essay_id": "mysql_article_52126",
+            "idees_fondamentales": [
+                "perception n'est pas enregistrement",
+                "cognition énactive",
+                "facilité comme transformation des conditions de l'attention collective"
+            ],
+            "valeurs": [
+                "apprentissage comme transformation des capacités perceptives",
+                "facilitation comme transformation des conditions de l'attention collective"
+            ],
+            "posture_intellectuelle": [
+                "perspective de la perception comme inférence inconsciente",
+                "prévision permanente du cerveau",
+                "réflexivité et contemplatif dans la perception",
+                "utilisation des émotions pour prendre des décisions",
+                "mécanismes cognitifs impliqués dans les interactions spatiales",
+                "conception de la facilitation comme une pratique de la perception collective"
+            ]
+        },
+        {
+            "essay_id": "mysql_article_44487",
+            "idees_fondamentales": [
+                "l'analogie est un outil de persuasion et de clarification",
+                "l'analogie peut aider à rendre des idées et des raisonnements plus compréhensibles"
+            ],
+            "valeurs": [
+                "la précision",
+                "l'efficacité",
+                "l'innovation",
+                "l'humilité",
+                "la transparence"
+            ],
+            "posture_intellectuelle": [
+                "critique",
+                "analytique",
+                "prospectif",
+                "réflexif",
+                "descriptif",
+                "persuasif"
+            ]
+        },
+        {
+            "essay_id": "mysql_article_8293",
+            "idees_fondamentales": [
+                "formation en ligne",
+                "gains financiers",
+                "continuité de formation"
+            ],
+            "valeurs": [
+                "justice sociale",
+                "efficacité économique",
+                "innovation technologique"
+            ],
+            "posture_intellectuelle": [
+                "critique",
+                "analytique"
+            ]
+        },
+        {
+            "essay_id": "mysql_article_33026",
+            "idees_fondamentales": [
+                "multi-tâches nuisent à l'apprentissage",
+                "distraction est inefficace et pernicieuse",
+                "utilisation des appareils est detrimental à l'environnement académique"
+            ],
+            "valeurs": [
+                "respect de l'intérêt individuel",
+                "préoccupation pour l'attention collective",
+                "développement de compétences de gestion de l'attention"
+            ],
+            "posture_intellectuelle": [
+                "critique",
+                "analytique",
+                "réfléchissant",
+                "perspicace"
+            ]
+        },
+        {
+            "essay_id": "mysql_article_25999",
+            "idees_fondamentales": [
+                "Maîtrise des techniques",
+                "Pratique des exercices corporels",
+                "Communication des émotions"
+            ],
+            "valeurs": [
+                "Solidarité entre souffle et cordes vocales",
+                "Développement de la voix à travers ressources disponibles"
+            ],
+            "posture_intellectuelle": [
+                "Choix judicieux de bases solides",
+                "Structure d'apprentissage structurée",
+                "Utilisation de technologies pour apprendre à chanter"
+            ]
+        },
+        {
+            "essay_id": "mysql_article_33819",
+            "idees_fondamentales": [
+                "apprentissage des aspirants entrepreneurs",
+                "pérennité des apprentissages dans le temps",
+                "formation des individus proactifs"
+            ],
+            "valeurs": [
+                "croissance responsable",
+                "développement durable",
+                "décroissance"
+            ],
+            "posture_intellectuelle": [
+                "réflexivité",
+                "analyse critique",
+                "comparaison",
+                "étude comparative",
+                "evaluation",
+                "intervention dans le jeu",
+                "mise en place de phases spécifiques",
+                "utilisation de données pour comprendre les comportements",
+                "préparation de sujets complexes",
+                "résolution de problèmes",
+                "identification des faiblesses et amélioration des compétences"
+            ]
+        },
+        {
+            "essay_id": "mysql_article_36543",
+            "idees_fondamentales": [
+                "l'oculométrie",
+                "l'attention",
+                "apprentissage",
+                "méthodes d'enseignement"
+            ],
+            "valeurs": [
+                "compréhension",
+                "réduction de préjugés",
+                "amélioration de l'apprentissage"
+            ],
+            "posture_intellectuelle": [
+                "analytique",
+                "perspective critique"
+            ]
+        },
+        {
+            "essay_id": "mysql_article_43995",
+            "idees_fondamentales": [
+                "Identifier les lieux où s'incubent des futurs",
+                "Réinventer le métier d'assurance",
+                "Reinventer 'notre façon de travailler en interne'",
+                "Reinventer 'nos gens dont on prend soin'",
+                "Reinventer 'notre façon de penser'"
+            ],
+            "valeurs": [
+                "Égalité",
+                "Solidarité"
+            ],
+            "posture_intellectuelle": [
+                "Prospectif",
+                "Analytique",
+                "Descriptive"
+            ]
+        },
+        {
+            "essay_id": "mysql_article_9367",
+            "idees_fondamentales": [
+                "organisation centrale pour aider les enseignants"
+            ],
+            "valeurs": [
+                "disponibilité de ressources éducatives libres",
+                "utilisation et développement de tels ressources libres",
+                "encouragement et soutien des efforts bénévoles"
+            ],
+            "posture_intellectuelle": [
+                "intéressé(e) par l'utilisation des ressources et logiciels libres dans l'enseignement"
+            ]
+        },
+        {
+            "essay_id": "mysql_article_8292",
+            "idees_fondamentales": [
+                "croissance rapide de la formation à distance",
+                "émergence d'universités corporatives",
+                "extreme compétitivité du marché du travail"
+            ],
+            "valeurs": [
+                "justice",
+                "liberté",
+                "égalité",
+                "solidarité",
+                "autonomie"
+            ],
+            "posture_intellectuelle": [
+                "réflexif"
+            ]
+        },
+        {
+            "essay_id": "mysql_article_3671",
+            "idees_fondamentales": [
+                "Thèses et mémoires universitaires",
+                "Édition et distribution de documents académiques"
+            ],
+            "valeurs": [
+                "Justice",
+                "Liberté",
+                "Solidarité",
+                "Autonomie"
+            ],
+            "posture_intellectuelle": [
+                "Critique",
+                "Analytique"
+            ]
+        },
+        {
+            "essay_id": "mysql_article_26491",
+            "idees_fondamentales": [
+                "manuels scolaires numériques ont-ils vraiment leur place en Afrique",
+                "l'intégration des ouvrages scolaires numériques n’est-elle pas un pari risqué pour l’Afrique"
+            ],
+            "valeurs": [
+                "justice sociale",
+                "solidarité",
+                "liberté individuelle",
+                "progrès technologique",
+                "développement économique",
+                "accessibilité à l'éducation"
+            ],
+            "posture_intellectuelle": [
+                "réflexion critique",
+                "analyse comparative",
+                "observation empirique",
+                "préoccupation sociale",
+                "questionnement académique",
+                "discernement intellectuel"
+            ]
+        },
+        {
+            "essay_id": "mysql_article_43628",
+            "idees_fondamentales": [
+                "le luxe est associé à la rareté",
+                "la créativité",
+                "l'élégance"
+            ],
+            "valeurs": [
+                "richesse",
+                "statut",
+                "luxueux"
+            ],
+            "posture_intellectuelle": [
+                "analytique",
+                "prospectif"
+            ]
+        },
+        {
+            "essay_id": "mysql_article_52206",
+            "idees_fondamentales": [
+                "glissement progressive",
+                "enfermement progressif",
+                "dépendance des structures"
+            ],
+            "valeurs": [
+                "liberté de choisir",
+                "responsabilité personnelle",
+                "conséquences des actions"
+            ],
+            "posture_intellectuelle": [
+                "réflexivité",
+                "préoccupation avec les implications futures",
+                "compréhension complexe des systèmes sociaux"
+            ]
+        },
+        {
+            "essay_id": "mysql_article_52198",
+            "idees_fondamentales": [
+                "Désobéissance",
+                "Responsabilité",
+                "Éthique"
+            ],
+            "valeurs": [
+                "Justice",
+                "Solidarité",
+                "Autonomie"
+            ],
+            "posture_intellectuelle": [
+                "Critique",
+                "Analyse",
+                "Pragmatisme"
+            ]
+        },
+        {
+            "essay_id": "mysql_article_41600",
+            "idees_fondamentales": [
+                "moment_eureka",
+                "travail_contemplation"
+            ],
+            "valeurs": [
+                "inspiration",
+                "réflexion",
+                "créativité"
+            ],
+            "posture_intellectuelle": [
+                "analytique"
+            ]
+        },
+        {
+            "essay_id": "mysql_article_4503",
+            "idees_fondamentales": [
+                "Investissement en R&D",
+                "Technologie",
+                "Compétitivité internationale"
+            ],
+            "valeurs": [
+                "Soutien à l'innovation",
+                "Préservation de l'avantage technologique",
+                "Développement durable"
+            ],
+            "posture_intellectuelle": [
+                "Analytique",
+                "Prospectif"
+            ]
+        },
+        {
+            "essay_id": "mysql_article_10226",
+            "idees_fondamentales": [
+                "formation continue",
+                "enginering performance",
+                "flexibility in response systems"
+            ],
+            "valeurs": [
+                "efficacy and efficiency of training",
+                "confidence between clients and providers"
+            ],
+            "posture_intellectuelle": [
+                "critical approach to the subject",
+                "methodological framework for evaluation and follow-up"
+            ]
+        },
+        {
+            "essay_id": "mysql_article_36136",
+            "idees_fondamentales": [
+                "difficulté de l'intégration des nouveaux arrivants",
+                "laxisme envers les adolescents mâles",
+                "effet Pygmalion inverse"
+            ],
+            "valeurs": [
+                "francité",
+                "sensation de français",
+                "ressentiment face à la discrimination"
+            ],
+            "posture_intellectuelle": [
+                "perspective critique",
+                "observation approfondie",
+                "réflexion sur les effets de la discrimination"
+            ]
+        },
+        {
+            "essay_id": "mysql_article_10422",
+            "idees_fondamentales": [
+                "technologie",
+                "Internet haute vitesse",
+                "lignes électriques"
+            ],
+            "valeurs": [
+                "propagation de l'accès à la large bande",
+                "utilisation d'infrastructures existantes"
+            ],
+            "posture_intellectuelle": [
+                "critique",
+                "analytique"
+            ]
+        },
+        {
+            "essay_id": "mysql_article_48618",
+            "idees_fondamentales": [
+                "bifurcation",
+                "réduction des revenus",
+                "déclassement",
+                "recherche de nouvelles possibilités",
+                "changement de vie"
+            ],
+            "valeurs": [
+                "justice",
+                "solidarité",
+                "autonomie",
+                "liberté",
+                "égalité"
+            ],
+            "posture_intellectuelle": [
+                "critique",
+                "analytique",
+                "perspective prospective",
+                "réflexivité",
+                "descriptivité"
+            ]
+        },
+        {
+            "essay_id": "mysql_article_44553",
+            "idees_fondamentales": [
+                "réalité augmentée",
+                "langues",
+                "lettres"
+            ],
+            "valeurs": [
+                "amélioration de la compréhension linguistique",
+                "innovation technologique",
+                "exploration de nouvelles frontières de la littérature"
+            ],
+            "posture_intellectuelle": [
+                "critique",
+                "analytique",
+                "prospectif"
+            ]
+        },
+        {
+            "essay_id": "mysql_article_44097",
+            "idees_fondamentales": [
+                "commerce",
+                "monnaie",
+                "capitalisation",
+                "dépendance économique",
+                "épargne",
+                "charité"
+            ],
+            "valeurs": [
+                "solidarité",
+                "liberté individuelle",
+                "justice sociale",
+                "équité"
+            ],
+            "posture_intellectuelle": [
+                "critique",
+                "analytique",
+                "prospectif",
+                "réfléchi",
+                "descriptive"
+            ]
+        },
+        {
+            "essay_id": "mysql_article_36224",
+            "idees_fondamentales": [
+                "Peuple autochtone",
+                "Conservation du rhinocéros blanc",
+                "Numérisation",
+                "Poursuite du projet colonial"
+            ],
+            "valeurs": [
+                "Justice",
+                "Liberté",
+                "Egalité",
+                "Solidarité",
+                "Autonomie"
+            ],
+            "posture_intellectuelle": [
+                "Critique",
+                "Analyse",
+                "Pragmatique",
+                "Réflexivité",
+                "Descriptif"
+            ]
+        },
+        {
+            "essay_id": "mysql_article_50967",
+            "idees_fondamentales": [
+                "utilisation intensive d'engrais chimiques",
+                "dépendance des importations d'engrais et de céréales",
+                "limites du modèle agricole basé sur la productivité à tout prix"
+            ],
+            "valeurs": [
+                "préoccupation pour la santé humaine",
+                "concernement à l'environnement",
+                "démarche durable et respectueuse des limites écologiques"
+            ],
+            "posture_intellectuelle": [
+                "questionnement constant des méthodes agricoles actuelles",
+                "réflexion sur l'avenir de l'alimentation",
+                "promotion de modèles agricoles plus durables et respectueux des écosystèmes"
+            ]
+        },
+        {
+            "essay_id": "mysql_article_26474",
+            "idees_fondamentales": [
+                "portail Netvibes dédié à l'actualité du livre ancien",
+                "conception académique et ludique du site"
+            ],
+            "valeurs": [
+                "amour du livre ancien",
+                "dynamisme et diversité des ressources",
+                "intégrité académique et engagement publicitaire"
+            ],
+            "posture_intellectuelle": [
+                "critique approfondie des pratiques actuelles",
+                "vision prospective et réfléchie sur l'avenir du domaine",
+                "engagement constant dans la mise à jour des informations"
+            ]
+        },
+        {
+            "essay_id": "mysql_article_36154",
+            "idees_fondamentales": [
+                "intégration",
+                "exclusion",
+                "racisme"
+            ],
+            "valeurs": [
+                "liberté",
+                "solidarité",
+                "autonomie"
+            ],
+            "posture_intellectuelle": [
+                "perspective critique",
+                "réflexivité"
+            ]
+        },
+        {
+            "essay_id": "mysql_article_35642",
+            "idees_fondamentales": [
+                "Holacracy",
+                "Sociocracy"
+            ],
+            "valeurs": [
+                "Autonomie",
+                "Collaboration",
+                "Flexibilité",
+                "Innovation"
+            ],
+            "posture_intellectuelle": [
+                "Critique",
+                "Analyse",
+                "Pragmatisme"
+            ]
+        },
+        {
+            "essay_id": "mysql_article_9961",
+            "idees_fondamentales": [
+                "logiciel",
+                "mise en scène",
+                "interaction utilisateur"
+            ],
+            "valeurs": [
+                "innovation",
+                "créativité",
+                "amitié",
+                "science-fiction"
+            ],
+            "posture_intellectuelle": [
+                "prospectif",
+                "réfléchi",
+                "décrit"
+            ]
+        },
+        {
+            "essay_id": "mysql_article_3568",
+            "idees_fondamentales": [
+                "le webmastering éditorial est un métier à part entière"
+            ],
+            "valeurs": [
+                "la qualité d'audience ou le maximum de visites",
+                "fidélisation des internautes"
+            ],
+            "posture_intellectuelle": [
+                "choix et ciblage des contenus écrits",
+                "respect des techniques ergonomiques",
+                "gestion de contenus",
+                "actualisation de l'information"
+            ]
+        },
+        {
+            "essay_id": "mysql_article_24958",
+            "idees_fondamentales": [
+                "Cartographie",
+                "Infographie",
+                "Visualisation de données"
+            ],
+            "valeurs": [
+                "Clarté et lisibilité",
+                "Transparence",
+                "Objectivité"
+            ],
+            "posture_intellectuelle": [
+                "Historical perspective",
+                "Critical analysis",
+                "Empirical evidence"
+            ]
+        },
+        {
+            "essay_id": "mysql_article_47758",
+            "idees_fondamentales": [
+                "difficulties of integrating immigrants",
+                "impact on mental health"
+            ],
+            "valeurs": [
+                "protection and support for vulnerable populations",
+                "education as a pathway out of poverty"
+            ],
+            "posture_intellectuelle": [
+                "critical analysis of societal attitudes towards immigrants"
+            ]
+        },
+        {
+            "essay_id": "mysql_article_32937",
+            "idees_fondamentales": [
+                "Pédagogie des opprimés",
+                "Alphaétisation = libération"
+            ],
+            "valeurs": [
+                "Liberté",
+                "Egalité",
+                "Solidarité",
+                "Autonomie"
+            ],
+            "posture_intellectuelle": [
+                "Critique",
+                "Analytique",
+                "Pragmatique",
+                "Refléxive"
+            ]
+        },
+        {
+            "essay_id": "mysql_article_37896",
+            "idees_fondamentales": [
+                "fausses informations",
+                "méfiance envers les autorités",
+                "science et autodéfense"
+            ],
+            "valeurs": [
+                "autodéfense intellectuelle",
+                "science et technologie",
+                "précarité des travailleurs",
+                "révolution informatique et technique"
+            ],
+            "posture_intellectuelle": [
+                "critique",
+                "analytique",
+                "prospectif",
+                "réflexif"
+            ]
+        },
+        {
+            "essay_id": "mysql_article_574",
+            "idees_fondamentales": [
+                "L'avènement du livre électronique pourrait entraîner la fin du livre en papier",
+                "Le livre traditionnel est menacé par le livre électronique",
+                "Le livre électronique offre des avantages techniques et culturels"
+            ],
+            "valeurs": [
+                "Justice sociale",
+                "Liberté individuelle",
+                "Égalité devant la loi",
+                "Solidarité",
+                "Autonomie"
+            ],
+            "posture_intellectuelle": [
+                "Critique",
+                "Analyse",
+                "Pragmatisme",
+                "Réflexivité",
+                "Descriptivité"
+            ]
+        },
+        {
+            "essay_id": "mysql_article_44534",
+            "idees_fondamentales": [
+                "Mélange des styles narratifs",
+                "Utilisation de différents modes de narration",
+                "Évolution des échelles et perspectives"
+            ],
+            "valeurs": [
+                "Transparence et accessibilité de la science",
+                "Promotion de la culture populaire",
+                "Participation active des personnages et témoins"
+            ],
+            "posture_intellectuelle": [
+                "Critique et analyse",
+                "Exploration de multiples angles de vision",
+                "Intégration de divers éléments graphiques et narratifs"
+            ]
+        }
+    ]
+}
